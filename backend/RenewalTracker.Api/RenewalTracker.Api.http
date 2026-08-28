@@ -1,0 +1,6 @@
+@RenewalTracker.Api_HostAddress = http://localhost:5211
+
+GET {{RenewalTracker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

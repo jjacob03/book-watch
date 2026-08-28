@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RenewalTracker.Api/RenewalTracker.Api.csproj" />
+  <Project Path="RenewalTracker.Domain/RenewalTracker.Domain.csproj" />
+  <Project Path="RenewalTracker.Infrastructure/RenewalTracker.Infrastructure.csproj" />
+  <Project Path="RenewalTracker.Tests/RenewalTracker.Tests.csproj" />
+</Solution>
